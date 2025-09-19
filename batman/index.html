@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arkham play</title>
+
+  <!-- Bootstrap e ícones -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="p-5">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <img src="img/batman-logo.png" class="nav-img" alt="Logo do Batman" loading="lazy">
+
+      <ul class="nav mt-5">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#jogos">Jogos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+
+      <!-- Menu de acessibilidade -->
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">
+          Acessibilidade
+        </button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+          <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+          <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="Diminuir o tamanho da fonte">A-</button>
+          <button id="alterna-contraste" class="btn btn-primary fw-bold" aria-label="Alternar contraste">
+            <i class="bi bi-shadows"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="container my-5">
+
+    <!-- Início -->
+    <section id="inicio" class="my-5">
+      <div class="inicio-fundo d-flex justify-content-between align-items-center">
+        <div class="esquerda-conteudo">
+          <h1 class="display-4 text-white fst-italic fw-bold">
+            Bem-vindo ao mundo dos jogos do Batman
+          </h1>
+          <img src="img/Batman-Logo-Download-Transparent.png" class="mb-3" alt="Logo escrito Batman" width="400" height="200" loading="lazy">
+          <a href="#jogos" class="btn btn-primary btn-lg botao-inicio fw-semibold">Conhecer jogos</a>
+        </div>
+      
+    </section>
+
+    <!-- Sobre os jogos -->
+    <section id="jogos" class="my-5 pt-6 secao-tropicalia" tabindex="0"
+             aria-label="Seção explicativa sobre os jogos do Batman">
+      <div class="container d-flex align-items-center">
+        <div class="col-4 d-flex justify-content-center">
+          <img src="img/arkham.png" class="rounded-pill" width="273" height="331"
+               alt="Capa do jogo Batman Arkham Knight" loading="lazy">
+        </div>
+        <div class="col-5">
+          <h2>Jogos do Batman</h2>
+          <p class="p-2">
+            Os jogos do Batman conquistaram milhões de fãs por oferecerem ação, investigação e uma experiência imersiva no universo sombrio de Gotham City. A série mais conhecida é a <strong>trilogia Arkham</strong>, com títulos como <em>Batman: Arkham Asylum</em>, <em>Arkham City</em> e <em>Arkham Knight</em>, elogiados por seus combates fluidos e histórias envolventes. Há também clássicos como <em>Lego Batman</em>, que trazem uma versão divertida e humorada do herói.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" tabindex="0" aria-label="Seção de galeria de imagens de jogos do Batman">
+      <h2 class="text-center pt-5">Galeria</h2>
+      <div class="container p-3 mt-3 fundo-galeria">
+        <div class="row justify-content-md-center">
+          <div class="col-md-4">
+            <img src="img/arkham-city.png" class="img-fluid rounded-5"
+                 alt="Imagem do jogo Batman Arkham City" loading="lazy">
+          </div>
+          <div class="col-md-4">
+            <img src="img/arkham-asylum.png" class="img-fluid rounded-5"
+                 alt="Imagem do jogo Batman Arkham Asylum" loading="lazy">
+          </div>
+        </div>
+        <div class="row mt-4 justify-content-md-center">
+          <div class="col-md-4">
+            <img src="img/arkham-knight.png" class="img-fluid rounded-5"
+                 alt="Imagem do jogo Batman Arkham Knight" loading="lazy">
+          </div>
+          <div class="col-md-4">
+            <img src="img/the-telltales-series.png" class="img-fluid rounded-5"
+                 alt="Imagem do jogo the the-telltales-series" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+      <div class="container p-5 d-flex justify-content-center">
+        <div class="col-md-8 col-lg-10 rounded-5 formulario">
+          <h2 class="mb-3">Entre em contato com os fãs de Batman</h2>
+          <form>
+            <div class="form-group mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome"
+                     class="form-control rounded-3 mt-1"
+                     placeholder="Digite seu nome completo">
+            </div>
+            <div class="form-group mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email"
+                     class="form-control rounded-3 mt-1"
+                     placeholder="Digite seu email">
+            </div>
+            <div class="form-group mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem"
+                        class="form-control rounded-4 mt-2"
+                        rows="4" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">
+                Enviar mensagem
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center p-3 fst-italic">
+    <p>Siga os Arkham play:</p>
+    <i class="bi bi-whatsapp"></i>
+    <i class="bi bi-instagram"></i>
+    <i class="bi bi-tiktok"></i>
+    <p class="mt-3">Desenvolvido por Laryssa Cristovao. Projeto fictício sem fins comerciais.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

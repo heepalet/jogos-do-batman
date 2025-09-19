@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+
+:root {
+    --amarelo-batman: #FFD700;
+    --cinza-escuro: #1c1c1c;
+    --cinza-claro: #2f2f2f;
+    --branco-suave: #f4f4f4;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cinza-escuro);
+    color: white;
+}
+
+header {
+    background-color: #000;
+    border-bottom: 2px solid var(--amarelo-batman);
+}
+
+.nav-link {
+    color: var(--amarelo-batman) !important;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: white !important;
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+/* Fundo com imagem escura */
+.inicio-fundo {
+    background-image: url('img/gotham.png'); /* Coloque uma imagem escura de Gotham ou do Batman */
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.img-inicio {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    z-index: 1;
+}
+
+.botao-inicio {
+    background-color: var(--amarelo-batman);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    color: #000;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.botao-inicio:hover {
+    background-color: white;
+    color: black;
+}
+
+.display-4 {
+    text-shadow: 2px 2px #000;
+}
+
+#sobre {
+    background-color: var(--cinza-claro);
+    border-radius: 20px;
+    padding: 2rem;
+    color: var(--branco-suave);
+}
+
+/* Galeria */
+#galeria {
+    background-color: #111;
+}
+
+.fundo-galeria {
+    background: none;
+}
+
+#galeria img {
+    border: 2px solid var(--amarelo-batman);
+    transition: transform 0.3s;
+}
+
+#galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* Formulário */
+#contato {
+    background-color: #222;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #333;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+    font-weight: bold;
+    color: white;
+}
+
+.formulario button {
+    background-color: var(--amarelo-batman);
+    border: none;
+    font-weight: bold;
+    color: #000;
+}
+
+.form-control {
+    background-color: #444;
+    color: white;
+    border: none;
+}
+
+.form-control::placeholder {
+    color: #ccc;
+}
+
+/* Acessibilidade */
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+}
+
+.apresenta-lista {
+    display: none;
+}
+
+.alto-contraste{
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario{
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link{
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary{
+    background-color: var(--alto-contraste-link);
+    color: var(--alto-contraste-fundo)
+}
+/* Rodapé */
+footer {
+    background-color: #000;
+    color: var(--amarelo-batman);
+    font-size: 0.9rem;
+    border-top: 2px solid var(--amarelo-batman);
+}
+
+footer i {
+    font-size: 1.5rem;
+    margin: 0 0.5rem;
+    color: white;
+    transition: color 0.3s;
+}
+
+footer i:hover {
+    color: var(--amarelo-batman);
+}
